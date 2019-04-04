@@ -1,0 +1,1 @@
+Se requiere un juego programado en C++ que simule el juego de mesa Scrabble, en el cual cuatro jugadores compiten con el objetivo de formar palabras y obtener un puntaje por estas.
