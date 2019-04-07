@@ -11,7 +11,7 @@
 10. Yo como jugador quiero poder consultar la validez de una palabra para ganar puntos en caso de que alguien la desconozca.
 11. Yo como jugador quiero que la partida termine al quedarse sin letras para que no sea muy largo el juego.
 
-## Feature:
+## Features:
 1. Menú de inicio.
 2. Opción de unirse mediante un código o comenzar un juego nuevo.
 3. Restringir cantidad máxima de jugadores a 4.
