@@ -24,4 +24,6 @@
 * Generar: crea el tablero, establece [x,y], los adjacentes y los comodines del tablero. Tipo: void
 * Acomodar: Busca el nodo y acomoda la ficha de forma que quede en linea con el tablero. Tipo: nodo*
 * Quitar: no permite colocar fichas en posiciones "prohibidas" y retorna la ficha al jugador. Tipo: nodo*
-* Puntuación: Establece los comodines del tablero, pts extra, dobles de palabra, etc.
+* Puntuación: Establece los comodines del tablero, pts extra, dobles de palabra, etc. Tipo: void
+* ImprimirPosiciones: imprime las posiciones [x,y] de los nodos que se estan creando. Tipo: void
+* ImprimirLetra: imprime la letra en consola, en una simulacion de tablero separando los nodos por "," y las lineas con []. Tipo: void
